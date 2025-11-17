@@ -5,6 +5,7 @@ PLAYER_RADIUS = 20 # the radius of the player's ship
 PLAYER_TURN_SPEED = 300
 PLAYER_SPEED = 200
 PLAYER_SHOOT_SPEED = 500
+PLAYER_SHOOT_COOLDOWN_SECONDS = 0.3
 
 LINE_WIDTH = 2 # the width of the ines that draw the player's ship
 
